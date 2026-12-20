@@ -702,5 +702,16 @@
   "discord": "https://discord.gg/MuB7qfBncg",
   "twitter": "https://twitter.com/eco_stake",
   "telegram": ""
-} 
+},{
+  "icon": "logoluxa.png",
+  "title": "LUXA Ecosystem",
+  "text": "Sovereign Architecture. Shared Wealth & True Ownership. An autonomous Layer 1 consensus protocol engineered for absolute economic redistribution.",
+  "featured": false,
+  "category": "Contract",
+  "website": "https://luxaecosystem.xyz",
+  "github": "https://github.com/luxaecosystem/luxa-chain",
+  "discord": "https://discord.gg/N6VX7DuVC",
+  "twitter": "https://twitter.com/luxaecosystem",
+  "telegram": "https://t.me/LuxaEcosystemBot"
+}
 ]

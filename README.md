@@ -24,6 +24,8 @@ projects/my-project-name/index.json
 "website_link": "https://junochain.com"
 }
 ```
+
+
 name: This is the name of your project
 
 type: Choose one of the following:
