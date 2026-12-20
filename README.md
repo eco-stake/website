@@ -18,32 +18,12 @@ projects/my-project-name/index.json
 "image": "main-icon.png",
 "state": 1,
 "twitter_link": "twitter.com/junonetwork",
-"tg_link": "t.me/LuxaEcosystemBot",
+"tg_link": "t.me/junonetwork",
 "address": "juno-smartcontract-address",
 "github_link": "github-link",
 "website_link": "https://junochain.com"
 }
 ```
-
-
-{
-  "name": "LUXA Ecosystem",
-  
-  "type": "Contracts",
-  "image": "logoluxa.png",
-  "state": 1,
-  "twitter_link": "twitter.com/luxaecosystem",
-  "tg_link": "t.me/LuxaEcosystemBot",
-  "address": "",
-  "github_link": "https://github.com/luxaecosystem/luxa-chain",
-  "website_link": "https://luxaecosystem.xyz"
-}
-
-
-
-
-
-
 
 
 name: This is the name of your project
